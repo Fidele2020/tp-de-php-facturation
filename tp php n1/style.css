@@ -1,0 +1,150 @@
+body{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+header{
+    display: flex;
+    gap: 10px;
+    padding: 20px;
+    align-items: center;
+    height: 7rem;
+    box-shadow: 10px 1px 10px black;
+    justify-content: space-between;
+    background-color: #e6ebed;
+}
+header img{
+    width: 100px;
+    height: 100px;
+}
+#yo{
+    display: flex;
+    align-items: center;
+}
+header h1{
+    font-size: 5rem;
+}
+header h1 span{
+    color: blueviolet;
+}
+.bienvenu{
+    display: flex;
+    justify-content: center;
+}
+.bienvenu h1 span{
+    color: blueviolet;
+}
+main{
+    margin-left: 8rem;
+    width: 80%;
+    background-color: rgb(135, 132, 136);
+    height: 55vh;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+main .catalogue{
+    background-color: rgb(179, 178, 178);
+    width: 50%;
+    border-radius: 10px;
+}
+.infos{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+form{
+    background-color: blueviolet;
+    display: flex;
+    flex-direction: column;
+    width: 70%;
+    height: 60%;
+    padding: 1rem;
+    gap: 20px;
+    border-radius: 10px;
+}
+#nom{
+    margin-left: 1.3rem;
+}
+label{
+    font-weight: bold;
+    text-transform: capitalize;
+}
+input{
+    width: 80%;
+    border-radius: 5px;
+    height: 20px;
+    font-weight: bold;
+    
+}
+#soumet{
+    width: 20%;
+    background-color: greenyellow;
+    cursor: pointer;
+    margin: 20%;
+    margin-left: 40%;
+}
+.catalogue{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.produit{
+    width: 90%;
+    height: 75%;
+    
+}
+.gaga{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    grid-auto-flow: column;
+    grid-template-rows: repeat(8, auto);
+}
+.cadre1{
+    width: 20%;
+    min-height: 20rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    border: 2px dashed black;
+    position: absolute;
+    left: 40%;
+    top: 10%; 
+}
+.cadre2{
+    width: 96%;
+    border-radius: 10px;
+    border: 2px dashed black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.ligne{
+    height: 1px;
+    background-color: black;
+    width: 90%;
+}
+.gros{
+    width: 90%;
+    min-height: 15rem;
+    margin-top: 5%;
+    display: flex;
+    padding: 10px;
+}
+.produit{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+}
+.prix{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+#cin{
+    text-decoration: underline;
+}
